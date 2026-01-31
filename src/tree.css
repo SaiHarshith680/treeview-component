@@ -1,0 +1,6 @@
+
+.tree-node{position:relative;padding-left:20px;margin-left:20px;border-left:2px dashed #ccc;}
+.node-content{display:flex;align-items:center;gap:10px;padding:5px;}
+.node-circle{width:20px;height:20px;border-radius:50%;flex-shrink:0;}
+.node-blue{background:#4da3ff;}
+.node-green{background:#8ee26b;}

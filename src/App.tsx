@@ -1,0 +1,1 @@
+import React from 'react';import TreeView from './components/TreeView';export default()=> <div style={{padding:20}}><h2>TreeView Demo</h2><TreeView/></div>;
